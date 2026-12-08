@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/chtklc/chtklc/3d3d8893bdac789f171cc5120f855bf2e0b67014/assets/pocket-globe-banner.svg" width="1120" alt="Cahit Kılıç, GIS Engineer and Full-Stack Developer. A child waves, takes a small Earth out of a pocket, and spins it on a fingertip.">
+<img src="https://raw.githubusercontent.com/chtklc/chtklc/42bd1e24073f8e05964ede8595683412221ea9f0/assets/pocket-globe-banner.svg" width="1120" alt="Cahit Kılıç, GIS Engineer and Full-Stack Developer. A young caricature of Cahit waves, takes a small Earth out of his pocket, and spins it on a fingertip.">
 
 I build web maps and spatial APIs, run computer vision on NVIDIA Jetson, and bring GPS and IoT sensor data into the same operational map.
 

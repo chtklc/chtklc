@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/chtklc/chtklc/a78040d4fa84c25b92d2f275f8d112754fb699d1/assets/orbital-banner.svg" width="1120" alt="Cahit Kılıç, GIS Engineer and Full-Stack Developer. Geospatial systems, edge AI, and IoT telemetry. Earth spins as a satellite travels in front of and behind it.">
+<img src="https://raw.githubusercontent.com/chtklc/chtklc/3d3d8893bdac789f171cc5120f855bf2e0b67014/assets/pocket-globe-banner.svg" width="1120" alt="Cahit Kılıç, GIS Engineer and Full-Stack Developer. A child waves, takes a small Earth out of a pocket, and spins it on a fingertip.">
 
 I build web maps and spatial APIs, run computer vision on NVIDIA Jetson, and bring GPS and IoT sensor data into the same operational map.
 

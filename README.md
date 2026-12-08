@@ -1,29 +1,41 @@
-<p align="center">
-  <img width="100%" alt="Cahit Kılıç | GIS Engineer and Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&amp;height=218&amp;section=header&amp;color=0:102B43,100:14786D&amp;text=Cahit%20K%C4%B1l%C4%B1%C3%A7&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;desc=GIS%20Engineer%20%2F%20Full-Stack%20Developer&amp;descSize=20&amp;descAlignY=59" />
-</p>
+<img src="./assets/orbital-banner.svg" width="1120" alt="Cahit Kılıç, GIS Engineer and Full-Stack Developer. Geospatial systems, edge AI, and IoT telemetry. An orbiting satellite passes a globe marked at Istanbul.">
 
-<p align="center">
-  I build interactive maps and the APIs behind them.<br />
-  I enjoy making geographic data easier to explore, query, and use.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/cahit-kili%C3%A7-9b5223128/"><img alt="Connect with Cahit on LinkedIn" src="https://img.shields.io/badge/Connect%20on%20LinkedIn-12605A?style=for-the-badge" /></a>
-</p>
+I build web maps and spatial APIs, run computer vision on NVIDIA Jetson, and bring GPS and IoT sensor data into the same operational map.
 
 ## Focus areas
 
-| Spatial data | Web mapping | Backend engineering |
-| :--- | :--- | :--- |
-| Spatial queries, data processing, and geospatial workflows | Interactive maps, visualization, and map services | APIs and application backends for spatial systems |
+> 🗺️ **Geospatial engineering**  
+> Interactive maps, spatial queries, and routing with PostGIS, ArcGIS, Leaflet, OSRM, and Valhalla.
+
+> ⚡ **Edge AI & computer vision**  
+> YOLO and TensorRT on Jetson for on-vehicle detection and waste-container fill-level estimation.
+
+> 📡 **IoT & telemetry**  
+> NB-IoT fill-level sensors and GPS feeds for monitoring assets and vehicles in the field.
+
+> 🧩 **Full-stack & backend**  
+> ASP.NET Core APIs and PostgreSQL backends for map-based planning and reporting.
 
 ## Tech stack
 
-![C# and .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-2D5778?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-12605A?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-574A11?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Leaflet](https://img.shields.io/badge/Leaflet-1F634A?style=flat-square&logo=leaflet&logoColor=white)
-![ArcGIS Maps SDK](https://img.shields.io/badge/ArcGIS%20Maps%20SDK-255578?style=flat-square&logo=arcgis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-176181?style=flat-square&logo=docker&logoColor=white)
+**GIS & routing**  
+<img width="103" src="https://img.shields.io/badge/PostGIS-176B65?style=for-the-badge" alt="PostGIS">
+<img width="118" src="https://img.shields.io/badge/ArcGIS-185B77?style=for-the-badge&amp;logo=arcgis&amp;logoColor=white" alt="ArcGIS">
+<img width="126" src="https://img.shields.io/badge/Leaflet-245F48?style=for-the-badge&amp;logo=leaflet&amp;logoColor=white" alt="Leaflet">
+<img width="77" src="https://img.shields.io/badge/OSRM-176B65?style=for-the-badge" alt="OSRM">
+<img width="115" src="https://img.shields.io/badge/Valhalla-185B77?style=for-the-badge" alt="Valhalla">
+
+**Edge AI & IoT**  
+<img width="185" src="https://img.shields.io/badge/NVIDIA_Jetson-315A32?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="NVIDIA Jetson">
+<img width="99" src="https://img.shields.io/badge/YOLO-5850A3?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=white" alt="YOLO">
+<img width="139" src="https://img.shields.io/badge/TensorRT-315A32?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="TensorRT">
+<img width="90" src="https://img.shields.io/badge/NB--IoT-225D83?style=for-the-badge" alt="NB-IoT">
+
+**Application development**  
+<img width="124" src="https://img.shields.io/badge/C%23_%26_.NET-5133A7?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C# and .NET">
+<img width="110" src="https://img.shields.io/badge/Python-315980?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+<img width="160" src="https://img.shields.io/badge/PostgreSQL-335E8B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+<img width="146" src="https://img.shields.io/badge/JavaScript-655114?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
+<img width="113" src="https://img.shields.io/badge/Docker-225D83?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+
+<a href="https://www.linkedin.com/in/cahit-kili%C3%A7-9b5223128/"><img width="219" src="https://img.shields.io/badge/Connect_on_LinkedIn-225D83?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
